@@ -3,6 +3,9 @@
         <DefineConstants>$(DefineConstants);GENERATE_BASIC;</DefineConstants>
     </PropertyGroup>
 
-    <Import Project="../../LibKubernetesGenerator.target" /> 
+    <Import Project="../../LibKubernetesGenerator.target" />
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" VersionOverride="10.0.0" />
+  </ItemGroup> 
 
 </Project>
